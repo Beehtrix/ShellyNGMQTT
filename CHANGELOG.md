@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.7.0](https://github.com/AaronLionsheep/ShellyNGMQTT/compare/v1.6.2...v1.7.0) (2026-12-13)
+
+
+### Features
+
+* add LED color control for plugs ([#355](https://github.com/AaronLionsheep/ShellyNGMQTT/issues/355)) ([b0f9ef8](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/b0f9ef836c00b57d874529bdcdd013cb0c939742))
+* add NTP server to system settings ([#358](https://github.com/AaronLionsheep/ShellyNGMQTT/issues/358)) ([3017c75](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/3017c75a8ce5787e599e9717f3369c1e638b846c))
+* add plug LED and button settings ([#351](https://github.com/AaronLionsheep/ShellyNGMQTT/issues/351)) ([26722fd](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/26722fd149645a609321c31962141296949c02d5))
+* choose message type from a menu ([#356](https://github.com/AaronLionsheep/ShellyNGMQTT/issues/356)) ([5299f61](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/5299f61417679a2015164550f18ed28c01920c85))
+* **component:** add illuminance component ([#350](https://github.com/AaronLionsheep/ShellyNGMQTT/issues/350)) ([dc9c962](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/dc9c9621a05e1cc45d3ce820bebe3dfa8fac06df))
+* **device:** add Shelly Outdoor Plug S Gen3 ([3be841d](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/3be841dbbc82055d7fac09f40a69a79373ab9695))
+* **device:** add Shelly Plug CN Gen3 ([3be841d](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/3be841dbbc82055d7fac09f40a69a79373ab9695))
+* **device:** add Shelly Plug M Gen3 ([3be841d](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/3be841dbbc82055d7fac09f40a69a79373ab9695))
+* **device:** add Shelly Plug PM Gen3 ([1910697](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/191069719011b2004cfbfd5127c739290f3ee132))
+* **device:** add Shelly Plug S Gen3 ([3be841d](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/3be841dbbc82055d7fac09f40a69a79373ab9695))
+* **device:** add Shelly Plug US Gen4 ([03c9c93](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/03c9c937059b7044221f86253c9866607af164e0))
+* support Indigo's energy reset action ([#359](https://github.com/AaronLionsheep/ShellyNGMQTT/issues/359)) ([6f0f716](https://github.com/AaronLionsheep/ShellyNGMQTT/commit/6f0f7168122b5288a96fe82f86af5999bb7ea9df))
+
 ## [1.6.2](https://github.com/AaronLionsheep/ShellyNGMQTT/compare/v1.6.1...v1.6.2) (2026-12-13)
 
 
