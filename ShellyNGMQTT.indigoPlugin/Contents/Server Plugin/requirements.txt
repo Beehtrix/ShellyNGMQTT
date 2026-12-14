@@ -16,7 +16,7 @@ bluetooth-adapters==2.4.0
     #   bleak-retry-connector
     #   bluetooth-auto-recovery
     #   habluetooth
-bluetooth-auto-recovery==1.6.4
+bluetooth-auto-recovery==1.7.2
     # via habluetooth
 bluetooth-data-tools==1.29.24
     # via
@@ -44,7 +44,7 @@ dbus-fast==5.2.0 ; sys_platform == 'linux'
     #   bleak-retry-connector
     #   bluetooth-adapters
     #   habluetooth
-habluetooth==7.3.0
+habluetooth==8.1.2
     # via
     #   -r requirements.in
     #   bluetooth-sensor-state-data
@@ -92,17 +92,17 @@ winrt-runtime==4.2.1 ; sys_platform == 'win32'
     #   winrt-windows-foundation
     #   winrt-windows-foundation-collections
     #   winrt-windows-storage-streams
-winrt-windows-devices-bluetooth==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-devices-bluetooth==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via bleak
-winrt-windows-devices-bluetooth-advertisement==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-devices-bluetooth-advertisement==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via bleak
-winrt-windows-devices-bluetooth-genericattributeprofile==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-devices-bluetooth-genericattributeprofile==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via bleak
-winrt-windows-devices-enumeration==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-devices-enumeration==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via bleak
-winrt-windows-devices-radios==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-devices-radios==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via bleak
-winrt-windows-foundation==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-foundation==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via
     #   bleak
     #   winrt-windows-devices-bluetooth
@@ -112,7 +112,7 @@ winrt-windows-foundation==4!10.0.28000.2957 ; sys_platform == 'win32'
     #   winrt-windows-devices-radios
     #   winrt-windows-foundation-collections
     #   winrt-windows-storage-streams
-winrt-windows-foundation-collections==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-foundation-collections==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via
     #   bleak
     #   winrt-windows-devices-bluetooth
@@ -122,7 +122,7 @@ winrt-windows-foundation-collections==4!10.0.28000.2957 ; sys_platform == 'win32
     #   winrt-windows-devices-radios
     #   winrt-windows-foundation
     #   winrt-windows-storage-streams
-winrt-windows-storage-streams==4!10.0.28000.2957 ; sys_platform == 'win32'
+winrt-windows-storage-streams==4!10.0.28000.3231 ; sys_platform == 'win32'
     # via
     #   bleak
     #   winrt-windows-devices-bluetooth
